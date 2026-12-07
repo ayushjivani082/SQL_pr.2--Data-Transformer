@@ -5,7 +5,7 @@
 repositories link :https://github.com/ayushjivani082/SQL_pr.2--Data-Transformer/tree/77c20eb9ab2ae93a6c64cedf7356dd143fd08859/SQL_2.Data%20Trannsformer
 
 
-video link:
+video link:https://drive.google.com/file/d/1ZmrbITjWe9KSRyMHSgpOW5AGucB4kBVe/view?usp=drive_link
 
 # 📊 DATA TRANSFORMER – SQL PROJECT
 
